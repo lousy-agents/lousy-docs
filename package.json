@@ -36,7 +36,7 @@
         "@lousy-agents/mcp": "5.25.0",
         "@modelcontextprotocol/server-sequential-thinking": "2026.8.31",
         "@playwright/mcp": "0.0.88",
-        "@playwright/test": "1.66.0",
+        "@playwright/test": "1.66.1",
         "@testing-library/jest-dom": "8.0.0",
         "@testing-library/react": "16.3.3",
         "@testing-library/user-event": "14.6.15",
