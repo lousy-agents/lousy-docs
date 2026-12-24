@@ -22,7 +22,7 @@
         "@astrojs/react": "5.0.7",
         "@astrojs/sitemap": "3.7.8",
         "@lousy-agents/lint": "5.25.6",
-        "antd": "6.7.4",
+        "antd": "6.7.5",
         "astro": "6.4.8",
         "astro-pagefind": "1.8.6",
         "pino": "10.4.0",
